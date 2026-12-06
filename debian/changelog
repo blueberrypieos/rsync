@@ -1,0 +1,5 @@
+rsync (3.5.2+ds1-1) blueberry-pie-os; urgency=medium
+
+  * rsync 3.5.2
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Thu, 26 Nov 2026 18:53:41 +0000

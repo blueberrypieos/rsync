@@ -1,0 +1,8 @@
+debian/build/obj/config.h
+debian/build/obj/daemon-parm.h
+debian/build/obj/default-cvsignore.h
+debian/build/obj/default-dont-compress.h
+debian/build/obj/help-rsync.h
+debian/build/obj/help-rsyncd.h
+debian/build/obj/proto.h
+debian/build/obj/rounding.h

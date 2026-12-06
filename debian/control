@@ -1,0 +1,22 @@
+Source: rsync
+Section: community/net
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ libzstd-dev (>= 1.6.0+ds1-1)
+Standards-Version: 4.7.4
+Homepage: https://rsync.samba.org/
+Vcs-Git: https://github.com/blueberrypieos/rsync.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/rsync
+Rules-Requires-Root: no
+
+Package: rsync
+Architecture: darwin-arm64
+Depends: libiconv (>= 115.120.2+ds2-2), liblz4 (>= 1.10.0+ds1-2),
+ libsystem (>= 1356-3), libxxhash (>= 0.8.4+ds1-2),
+ libzstd (>= 1.6.0+ds1-1), openssl (>= 3.5.9+ds1-2), zlib (>= 1.4+ds1-1)
+Recommends: openssh
+Description: fast remote file copy program
+ Rsync efficiently synchronizes local and remote directory trees using
+ delta transfers. It supports checksums, compression, hard links, Darwin
+ ACLs and extended attributes.
